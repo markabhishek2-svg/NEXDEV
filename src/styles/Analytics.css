@@ -1,0 +1,527 @@
+/* =========================================
+   NEXDEV — ANALYTICS
+   ========================================= */
+
+.analytics-page {
+  width: 100%;
+  padding-bottom: 48px;
+}
+
+/* =========================================
+   ERROR
+   ========================================= */
+
+.analytics-error {
+  border-color: #d64545 !important;
+}
+
+.analytics-error p {
+  color: #d64545;
+}
+
+/* =========================================
+   MAIN STATS
+   ========================================= */
+
+.analytics-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.analytics-card {
+  border: 1px solid #d9ddd8;
+  background: #fafaf8;
+  padding: 22px;
+}
+
+.analytics-card span {
+  display: block;
+  font-size: 13px;
+  color: #6c756d;
+  margin-bottom: 10px;
+}
+
+.analytics-card h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+  color: #26352f;
+}
+
+.analytics-card p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #737a74;
+}
+
+/* =========================================
+   SECTION
+   ========================================= */
+
+.analytics-section {
+  border: 1px solid #d9ddd8;
+  background: #fafaf8;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.analytics-section > h2 {
+  margin: 0;
+  color: #26352f;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.analytics-section > p {
+  color: #737a74;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 7px;
+}
+
+/* =========================================
+   SUBSECTIONS
+   ========================================= */
+
+.analytics-subsection {
+  margin-top: 32px;
+}
+
+.analytics-subsection h3 {
+  margin: 0 0 16px;
+  color: #26352f;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* =========================================
+   GETTING STARTED GRID
+   ========================================= */
+
+.getting-started {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin-top: 20px;
+  border: 1px solid #d9ddd8;
+  background: #d9ddd8;
+}
+
+.getting-started > div {
+  min-height: 82px;
+  padding: 18px;
+  background: #fafaf8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.getting-started strong {
+  font-size: 12px;
+  font-weight: 500;
+  color: #737a74;
+}
+
+.getting-started span {
+  font-size: 21px;
+  font-weight: 600;
+  color: #26352f;
+}
+
+/* =========================================
+   WEEKLY COMPARISON
+   ========================================= */
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.comparison-card {
+  border: 1px solid #d9ddd8;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.comparison-card span {
+  display: block;
+  font-size: 13px;
+  color: #737a74;
+  margin-bottom: 8px;
+}
+
+.comparison-card strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+  color: #26352f;
+}
+
+.comparison-card p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #737a74;
+}
+
+.weekly-change {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border: 1px solid #d9ddd8;
+  background: #ffffff;
+}
+
+.weekly-change strong {
+  color: #26352f;
+}
+
+.weekly-change span {
+  margin-left: 12px;
+  font-weight: 600;
+  color: #657461;
+}
+
+.weekly-change p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #737a74;
+}
+
+/* =========================================
+   PROGRESS
+   ========================================= */
+
+.analytics-progress {
+  margin-top: 24px;
+}
+
+.progress-row {
+  margin-bottom: 16px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+  font-size: 13px;
+  color: #5f6861;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #e2e5e1;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #657461;
+  transition: width 0.3s ease;
+}
+
+/* =========================================
+   PROJECT HEALTH
+   ========================================= */
+
+.section-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.section-heading-row p {
+  margin: 7px 0 0;
+  color: #737a74;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.section-label {
+  flex-shrink: 0;
+  border: 1px solid #d9ddd8;
+  padding: 6px 9px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #737a74;
+}
+
+.project-health-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.project-health-card {
+  border: 1px solid #d9ddd8;
+  background: #ffffff;
+  padding: 22px;
+}
+
+.health-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2e5e1;
+}
+
+.health-card-header h3 {
+  margin: 0;
+  color: #26352f;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.health-card-header > div > span {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #737a74;
+}
+
+.health-badge {
+  flex-shrink: 0;
+  padding: 5px 9px;
+  border: 1px solid #d9ddd8;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* =========================================
+   HEALTH STATES
+   ========================================= */
+
+.health-active .health-badge {
+  color: #536453;
+  border-color: #bfc9bf;
+  background: #f3f6f2;
+}
+
+.health-at_risk .health-badge {
+  color: #8a6d35;
+  border-color: #d9cda9;
+  background: #faf7ed;
+}
+
+.health-stalled .health-badge {
+  color: #9a4d4d;
+  border-color: #dfc1c1;
+  background: #fbf3f3;
+}
+
+.health-completed .health-badge {
+  color: #4e6657;
+  border-color: #c1cec4;
+  background: #f2f6f3;
+}
+
+.health-new .health-badge {
+  color: #59646c;
+  border-color: #c8ced2;
+  background: #f4f6f7;
+}
+
+/* =========================================
+   HEALTH PROGRESS
+   ========================================= */
+
+.health-progress {
+  margin-top: 20px;
+}
+
+/* =========================================
+   HEALTH METRICS
+   ========================================= */
+
+.health-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  margin-top: 20px;
+  background: #d9ddd8;
+  border: 1px solid #d9ddd8;
+}
+
+.health-metrics > div {
+  padding: 13px;
+  background: #fafaf8;
+}
+
+.health-metrics span {
+  display: block;
+  font-size: 11px;
+  color: #737a74;
+  margin-bottom: 5px;
+}
+
+.health-metrics strong {
+  display: block;
+  font-size: 14px;
+  color: #26352f;
+  font-weight: 600;
+}
+
+/* =========================================
+   HEALTH SIGNALS
+   ========================================= */
+
+.health-signals {
+  margin-top: 20px;
+}
+
+.health-signals h4 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #737a74;
+}
+
+.health-signal {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 9px 0;
+  border-top: 1px solid #e6e8e5;
+}
+
+.health-signal span {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d9ddd8;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.health-signal p {
+  margin: 1px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5f6861;
+}
+
+.health-signal.positive span {
+  color: #536453;
+  background: #f3f6f2;
+}
+
+.health-signal.warning span {
+  color: #8a6d35;
+  background: #faf7ed;
+}
+
+.health-empty {
+  margin-top: 20px;
+  border: 1px dashed #cfd4cf;
+  padding: 28px;
+  text-align: center;
+}
+
+.health-empty p {
+  margin: 0;
+  color: #737a74;
+  font-size: 13px;
+}
+
+/* =========================================
+   INSIGHT
+   ========================================= */
+
+.insight-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 18px;
+  border: 1px solid #d9ddd8;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.insight-icon {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cfd5cf;
+  color: #657461;
+}
+
+.insight-card strong {
+  display: block;
+  color: #26352f;
+  font-size: 14px;
+}
+
+.insight-card p {
+  margin: 6px 0 0;
+  color: #626b64;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1100px) {
+  .analytics-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .getting-started {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-health-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .analytics-section {
+    padding: 18px;
+  }
+
+  .analytics-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .getting-started {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading-row {
+    flex-direction: column;
+  }
+
+  .project-health-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .health-card-header {
+    flex-direction: column;
+  }
+}
