@@ -1,8 +1,8 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useAuth } from "../auth/AuthContext";
 import { supabase } from "../auth/supabase";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function Github() {
   const { user, loading: authLoading } = useAuth();
@@ -573,6 +573,17 @@ function Github() {
                     {loading
                       ? "Retrying..."
                       : "Retry GitHub Data"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={disconnectGithub}
+                    disabled={loading}
+                    style={{
+                      marginTop: "15px",
+                      marginLeft: "10px",
+                    }}
+                  >
+                    Use a different username
                   </button>
 
                 </div>

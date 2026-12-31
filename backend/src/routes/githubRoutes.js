@@ -5,6 +5,33 @@ const router = express.Router();
 
 const GITHUB_API = "https://api.github.com";
 
+// Accepts "name", "@name" or a github.com profile link and returns the bare
+// username, or "" if it cannot be a valid GitHub username.
+function normalizeGithubUsername(value) {
+  let name = String(value || "").trim();
+  name = name
+    .replace(/^https?:\/\/(www\.)?github\.com\//i, "")
+    .replace(/^@/, "")
+    .split(/[/?#]/)[0];
+  return /^[A-Za-z0-9][A-Za-z0-9-]{0,38}$/.test(name) ? name : "";
+}
+
+// Every request to GitHub goes through here. If GITHUB_TOKEN is set in the
+// backend environment it is sent along, raising the rate limit from 60 to
+// 5,000 requests per hour. Without it, the app still works (lower limit).
+function githubFetch(url) {
+  const headers = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "NEXDEV",
+  };
+
+  if (process.env.GITHUB_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
+  return fetch(url, { headers });
+}
+
 // =========================================
 // GET SAVED GITHUB CONNECTION
 // =========================================
@@ -63,7 +90,35 @@ router.post("/connection", requireAuth, async (req, res) => {
     }
 
     const cleanUsername =
-      github_username.trim();
+      normalizeGithubUsername(github_username);
+
+    if (!cleanUsername) {
+      return res.status(400).json({
+        status: "ERROR",
+        message:
+          "Enter a valid GitHub username (letters, numbers and hyphens only).",
+      });
+    }
+
+    // Make sure the user really exists before saving it
+    const check = await githubFetch(
+      `${GITHUB_API}/users/${encodeURIComponent(cleanUsername)}`
+    );
+
+    if (check.status === 404) {
+      return res.status(404).json({
+        status: "ERROR",
+        message: `GitHub user "${cleanUsername}" was not found.`,
+      });
+    }
+
+    if (!check.ok) {
+      return res.status(502).json({
+        status: "ERROR",
+        message:
+          "Could not verify that GitHub username right now. Please try again in a moment.",
+      });
+    }
 
     const { data, error } =
       await req.supabase
@@ -152,6 +207,7 @@ router.delete(
 
 router.get(
   "/profile/:username",
+  requireAuth,
   async (req, res) => {
     try {
       const { username } = req.params;
@@ -163,7 +219,7 @@ router.get(
         });
       }
 
-      const response = await fetch(
+      const response = await githubFetch(
         `${GITHUB_API}/users/${encodeURIComponent(
           username
         )}`
@@ -211,6 +267,7 @@ router.get(
 
 router.get(
   "/repositories/:username",
+  requireAuth,
   async (req, res) => {
     try {
       const { username } = req.params;
@@ -222,7 +279,7 @@ router.get(
         });
       }
 
-      const response = await fetch(
+      const response = await githubFetch(
         `${GITHUB_API}/users/${encodeURIComponent(
           username
         )}/repos?sort=updated&per_page=100`
@@ -310,7 +367,7 @@ router.get(
       // FETCH GITHUB PROFILE
       // -----------------------------------------
 
-      const profileResponse = await fetch(
+      const profileResponse = await githubFetch(
         `${GITHUB_API}/users/${encodeURIComponent(
           username
         )}`
@@ -339,7 +396,7 @@ router.get(
       // -----------------------------------------
 
       const repositoriesResponse =
-        await fetch(
+        await githubFetch(
           `${GITHUB_API}/users/${encodeURIComponent(
             username
           )}/repos?sort=updated&per_page=100`

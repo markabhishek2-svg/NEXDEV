@@ -1,4 +1,4 @@
-﻿// src/pages/Tasks.jsx
+// src/pages/Tasks.jsx
 // Full Tasks page: CRUD + due date + "blocked by" dependencies.
 import { useEffect, useState } from "react";
 import { supabase } from "../auth/supabase";
@@ -349,7 +349,7 @@ function Tasks() {
           <h1>Tasks</h1>
           <p>Manage your development tasks.</p>
         </div>
-        <div className="task-summary">
+        <div className="task-summary" style={{ display: "flex", gap: 16 }}>
           <span>{activeTasks.length} active</span>
           <span>{blockedTasks.length} blocked</span>
           <span>{completedTasks.length} completed</span>

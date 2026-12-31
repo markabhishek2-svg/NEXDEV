@@ -3,6 +3,7 @@
 // The engine picks the task and score; the AI text only explains them.
 import { useCallback, useEffect, useState } from "react";
 import { supabase } from "../auth/supabase";
+import { loadDemoData } from "../utils/demoData";
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
@@ -36,6 +37,8 @@ function deadlineText(days) {
 
 function NextActionCard() {
   const [state, setState] = useState({ status: "loading", data: null, message: "" });
+  const [demoBusy, setDemoBusy] = useState(false);
+  const [demoMessage, setDemoMessage] = useState("");
 
   const load = useCallback(async () => {
     setState((prev) => ({ ...prev, status: "loading" }));
@@ -55,6 +58,18 @@ function NextActionCard() {
   }, []);
 
   useEffect(() => { load(); }, [load]);
+
+  const handleLoadDemo = async () => {
+    setDemoBusy(true);
+    setDemoMessage("");
+    try {
+      await loadDemoData();
+      window.location.reload(); // refresh every dashboard section with the new data
+    } catch (e) {
+      setDemoMessage(e.message || "Could not load the demo data.");
+      setDemoBusy(false);
+    }
+  };
 
   const { status, data, message } = state;
 
@@ -80,8 +95,14 @@ function NextActionCard() {
         <p style={s.text}>
           {data.blockedCount > 0
             ? `${data.blockedCount} task${data.blockedCount === 1 ? " is" : "s are"} waiting on unfinished prerequisites. Finish a blocker first.`
-            : "Add a task to get a recommendation."}
+            : "Add a task to get a recommendation, or explore NEXDEV with sample projects."}
         </p>
+        {data.blockedCount === 0 && (
+          <button style={s.btn} onClick={handleLoadDemo} disabled={demoBusy}>
+            {demoBusy ? "Loading demo..." : "Try with demo data"}
+          </button>
+        )}
+        {demoMessage && <p style={s.small}>{demoMessage}</p>}
       </div>
     );
   }

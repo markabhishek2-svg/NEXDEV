@@ -19,6 +19,7 @@ function Projects() {
     name: "",
     description: "",
     tech: "",
+    importance: "3",
   });
 
   // ==========================================
@@ -149,6 +150,7 @@ function Projects() {
       name: "",
       description: "",
       tech: "",
+      importance: "3",
     });
 
     setEditingProjectId(null);
@@ -166,6 +168,7 @@ function Projects() {
       name: "",
       description: "",
       tech: "",
+      importance: "3",
     });
 
     setEditingProjectId(null);
@@ -183,6 +186,7 @@ function Projects() {
       name: project.name || "",
       description: project.description || "",
       tech: project.tech || "",
+      importance: String(project.importance || 3),
     });
 
     setEditingProjectId(project.id);
@@ -207,6 +211,7 @@ function Projects() {
       name: form.name.trim(),
       description: form.description.trim(),
       tech: form.tech.trim(),
+      importance: Number(form.importance) || 3,
 
       /*
         Keep the database column for compatibility.
@@ -280,6 +285,7 @@ function Projects() {
       name: form.name.trim(),
       description: form.description.trim(),
       tech: form.tech.trim(),
+      importance: Number(form.importance) || 3,
     };
 
     const { data, error } = await supabase
@@ -488,7 +494,7 @@ function Projects() {
           }
         >
           {showForm
-            ? "Ã— Close"
+            ? "\u00d7 Close"
             : "+ New Project"}
         </button>
 
@@ -542,6 +548,22 @@ function Projects() {
             value={form.tech}
             onChange={handleChange}
           />
+
+          <label style={{ fontSize: "13px", color: "#66666d" }}>
+            Project importance (higher importance raises the priority of its tasks)
+          </label>
+
+          <select
+            name="importance"
+            value={form.importance}
+            onChange={handleChange}
+          >
+            <option value="1">1 - Low</option>
+            <option value="2">2 - Minor</option>
+            <option value="3">3 - Normal</option>
+            <option value="4">4 - High</option>
+            <option value="5">5 - Critical</option>
+          </select>
 
           {/* ==================================
               PROGRESS IS AUTOMATIC
@@ -703,6 +725,13 @@ function Projects() {
 
                   </p>
                 )}
+
+                <p className="tech-stack">
+                  <strong>
+                    Importance:
+                  </strong>{" "}
+                  {project.importance || 3}/5
+                </p>
 
                 {/* ============================
                     PROGRESS

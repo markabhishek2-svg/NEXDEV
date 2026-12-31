@@ -22,11 +22,9 @@ import Github from "./pages/Github";
 import Analytics from "./pages/Analytics";
 import Notes from "./pages/Notes";
 import Settings from "./pages/Settings";
+import Help from "./pages/Help";
 
 
-import AIContextTest from "./components/AIContextTest";
-import AIReasoningTest from "./components/AIReasoningTest";
-import AIPromptTest from "./components/AIPromptTest";
 
 function App() {
   return (
@@ -118,24 +116,9 @@ function App() {
                       element={<Settings />}
                     />
 
-
-                    {/* =========================
-                        AI DEVELOPMENT TESTS
-                    ========================= */}
-
                     <Route
-                      path="/ai-context-test"
-                      element={<AIContextTest />}
-                    />
-
-                    <Route
-                      path="/ai-reasoning-test"
-                      element={<AIReasoningTest />}
-                    />
-
-                    <Route
-                      path="/ai-prompt-test"
-                      element={<AIPromptTest />}
+                      path="/help"
+                      element={<Help />}
                     />
 
                   </Routes>

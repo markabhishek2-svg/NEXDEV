@@ -20,7 +20,13 @@ NEXDEV — EXPRESS SERVER
 */
 
 // Middleware
-app.use(cors());
+app.use(
+  cors({
+    origin: process.env.CORS_ORIGIN
+      ? process.env.CORS_ORIGIN.split(",").map((item) => item.trim())
+      : true,
+  })
+);
 app.use(express.json({ limit: "1mb" }));
 
 /*
