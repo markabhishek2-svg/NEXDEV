@@ -23,7 +23,7 @@ const s = {
   text: { margin: "0 0 14px", fontSize: 14, lineHeight: 1.5 },
   chips: { display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 14 },
   chip: { fontSize: 12, padding: "4px 10px", borderRadius: 999, background: "#f1f3f5" },
-  btn: { fontSize: 12, padding: "6px 12px", borderRadius: 8, border: "1px solid #dfe3e8", background: "#fff", cursor: "pointer" },
+  btn: { fontSize: 12, padding: "6px 12px", borderRadius: 8, border: "1px solid #dfe3e8", background: "#fff", color: "#18181b", cursor: "pointer" },
   small: { fontSize: 13, opacity: 0.75, margin: "10px 0 0" },
   row: { display: "flex", justifyContent: "space-between", fontSize: 13, padding: "4px 0" },
 };
