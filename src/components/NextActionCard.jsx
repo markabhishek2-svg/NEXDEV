@@ -5,7 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import { supabase } from "../auth/supabase";
 import { loadDemoData } from "../utils/demoData";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "";
 
 const LABELS = {
   unblocks: "Tasks it unblocks",
