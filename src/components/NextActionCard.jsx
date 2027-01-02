@@ -74,11 +74,11 @@ function NextActionCard() {
   const { status, data, message } = state;
 
   if (status === "loading" && !data) {
-    return <div style={s.card}><span style={s.label}>Recommended next action</span><p style={s.small}>Analyzing your tasks…</p></div>;
+    return <div className="next-action" style={s.card}><span style={s.label}>Recommended next action</span><p style={s.small}>Analyzing your tasks…</p></div>;
   }
   if (status === "error") {
     return (
-      <div style={s.card}>
+      <div className="next-action" style={s.card}>
         <span style={s.label}>Recommended next action</span>
         <p style={s.text}>{message}</p>
         <button style={s.btn} onClick={load}>Try again</button>
@@ -89,7 +89,7 @@ function NextActionCard() {
   const rec = data.recommendation;
   if (!rec) {
     return (
-      <div style={s.card}>
+      <div className="next-action" style={s.card}>
         <div style={s.top}><span style={s.label}>Recommended next action</span><button style={s.btn} onClick={load}>Refresh</button></div>
         <h3 style={s.title}>Nothing to work on yet</h3>
         <p style={s.text}>
@@ -109,7 +109,7 @@ function NextActionCard() {
 
   const source = data.explanation?.source;
   return (
-    <div style={s.card}>
+    <div className="next-action" style={s.card}>
       <div style={s.top}>
         <span style={s.label}>Recommended next action</span>
         <button style={s.btn} onClick={load}>{status === "loading" ? "Refreshing…" : "Refresh"}</button>
@@ -119,12 +119,12 @@ function NextActionCard() {
       <p style={s.text}>{data.explanation?.text}</p>
 
       <div style={s.chips}>
-        <span style={s.chip}>Score {rec.score}</span>
-        <span style={s.chip}>{rec.unblocks > 0 ? `Unblocks ${rec.unblocks} task${rec.unblocks === 1 ? "" : "s"}` : "Unblocks nothing"}</span>
-        <span style={s.chip}>{deadlineText(rec.deadlineDays)}</span>
-        <span style={s.chip}>Idle {rec.idleDays} day{rec.idleDays === 1 ? "" : "s"}</span>
-        <span style={s.chip}>Project importance {rec.projectImportance}/5</span>
-        <span style={s.chip}>{rec.priority} priority</span>
+        <span className="chip" style={s.chip}>Score {rec.score}</span>
+        <span className="chip" style={s.chip}>{rec.unblocks > 0 ? `Unblocks ${rec.unblocks} task${rec.unblocks === 1 ? "" : "s"}` : "Unblocks nothing"}</span>
+        <span className="chip" style={s.chip}>{deadlineText(rec.deadlineDays)}</span>
+        <span className="chip" style={s.chip}>Idle {rec.idleDays} day{rec.idleDays === 1 ? "" : "s"}</span>
+        <span className="chip" style={s.chip}>Project importance {rec.projectImportance}/5</span>
+        <span className="chip" style={s.chip}>{rec.priority} priority</span>
       </div>
 
       <details>

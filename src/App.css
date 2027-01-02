@@ -1689,3 +1689,12 @@ textarea {
 .auth-success { background: #e9f5ec; color: #1f6b35; }
 .forgot-password, .auth-footer { margin-top: 16px; text-align: center; font-size: 13px; }
 .auth-page a { color: #26352f; font-weight: 600; }
+
+/* ===== Dashboard polish ===== */
+.next-action { background: #1f3a2c !important; border: none !important; box-shadow: 0 12px 28px rgba(31,58,44,0.22); }
+.next-action * { color: #fff; }
+.next-action h3 { font-size: 26px !important; }
+.next-action .chip { background: rgba(255,255,255,0.14) !important; }
+.next-action button { background: #fff !important; color: #1f3a2c !important; font-weight: 600 !important; }
+.dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+.task-summary > * { padding: 6px 14px; border: 1px solid #d9d9d4; border-radius: 999px; background: #fff; font-size: 14px; }

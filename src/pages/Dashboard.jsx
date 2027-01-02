@@ -371,71 +371,6 @@ function Dashboard() {
 
         </div>
 
-
-        <div className="dashboard-card">
-
-          <span>
-            Goals
-          </span>
-
-          <h2>
-            {goals.length}
-          </h2>
-
-          <p>
-            {completedGoals.length} completed
-          </p>
-
-        </div>
-
-
-        <div className="dashboard-card">
-
-          <span>
-            Notes
-          </span>
-
-          <h2>
-            {notes.length}
-          </h2>
-
-          <p>
-            Saved in your workspace
-          </p>
-
-        </div>
-
-      </div>
-
-
-      {/* DEVELOPER INSIGHT */}
-
-      <div className="dashboard-section">
-
-        <h2>
-          Developer Insight
-        </h2>
-
-        <div className="insight-card">
-
-          <div className="insight-icon">
-            ✦
-          </div>
-
-          <div>
-
-            <strong>
-              {insightTitle}
-            </strong>
-
-            <p>
-              {insightMessage}
-            </p>
-
-          </div>
-
-        </div>
-
       </div>
 
 
@@ -444,12 +379,11 @@ function Dashboard() {
       <div className="dashboard-section">
 
         <h2>
-          Today's Focus
+          Task Queue
         </h2>
 
         <p>
-          The work that currently deserves
-          your attention.
+          High-priority tasks first, otherwise your latest pending tasks.
         </p>
 
         {highPriorityTasks.length > 0 ? (
@@ -581,19 +515,6 @@ function Dashboard() {
           <div>
 
             <strong>
-              GOAL PROGRESS
-            </strong>
-
-            <span>
-              {averageGoalProgress}%
-            </span>
-
-          </div>
-
-
-          <div>
-
-            <strong>
               COMPLETED PROJECTS
             </strong>
 
@@ -696,72 +617,6 @@ function Dashboard() {
           </div>
 
         )}
-
-      </div>
-
-
-      {/* QUICK START */}
-
-      <div className="dashboard-section">
-
-        <h2>
-          Quick Start
-        </h2>
-
-        <div className="getting-started">
-
-          <div>
-
-            <strong>
-              01
-            </strong>
-
-            <span>
-              Create a project
-            </span>
-
-          </div>
-
-
-          <div>
-
-            <strong>
-              02
-            </strong>
-
-            <span>
-              Add development tasks
-            </span>
-
-          </div>
-
-
-          <div>
-
-            <strong>
-              03
-            </strong>
-
-            <span>
-              Set your goals
-            </span>
-
-          </div>
-
-
-          <div>
-
-            <strong>
-              04
-            </strong>
-
-            <span>
-              Track your progress
-            </span>
-
-          </div>
-
-        </div>
 
       </div>
 
