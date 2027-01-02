@@ -1698,3 +1698,5 @@ textarea {
 .next-action button { background: #fff !important; color: #1f3a2c !important; font-weight: 600 !important; }
 .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
 .task-summary > * { padding: 6px 14px; border: 1px solid #d9d9d4; border-radius: 999px; background: #fff; font-size: 14px; }
+
+.dashboard-page .getting-started { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
