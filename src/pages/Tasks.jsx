@@ -10,9 +10,9 @@ const styles = {
   meta: { display: "flex", flexWrap: "wrap", gap: 6, marginTop: 6, alignItems: "center" },
   badge: { fontSize: 11, fontWeight: 600, padding: "2px 8px", borderRadius: 999 },
   blocked: { background: "#fde8e8", color: "#b42318" },
-  due: { background: "#f2f5f1", color: "#202b24" },
+  due: { background: "#f1f3f5", color: "#444" },
   overdue: { background: "#fff1d6", color: "#9a5b00" },
-  chip: { fontSize: 11, padding: "2px 8px", borderRadius: 999, background: "#f2f5f1", color: "#3730a3" },
+  chip: { fontSize: 11, padding: "2px 8px", borderRadius: 999, background: "#eef2ff", color: "#3730a3" },
   chipBtn: { background: "none", border: "none", color: "inherit", cursor: "pointer", padding: "0 0 0 4px", fontSize: 12 },
   select: { fontSize: 12, padding: "2px 6px", maxWidth: 190 },
 };

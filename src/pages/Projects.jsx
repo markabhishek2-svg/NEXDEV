@@ -549,7 +549,7 @@ function Projects() {
             onChange={handleChange}
           />
 
-          <label style={{ fontSize: "13px", color: "#737e75" }}>
+          <label style={{ fontSize: "13px", color: "#66666d" }}>
             Project importance (higher importance raises the priority of its tasks)
           </label>
 
@@ -573,7 +573,7 @@ function Projects() {
             style={{
               padding: "12px 0",
               fontSize: "14px",
-              color: "#737e75",
+              color: "#666",
             }}
           >
             Project progress is automatically
@@ -770,7 +770,7 @@ function Projects() {
                     style={{
                       marginTop: "8px",
                       fontSize: "12px",
-                      color: "#737e75",
+                      color: "#777",
                     }}
                   >
                     {taskStats.total === 0

@@ -5,8 +5,8 @@
 .app {
   display: flex;
   min-height: 100vh;
-  background: #e9efe9;
-  color: #202b24;
+  background: #eeeeeb;
+  color: #18181b;
 }
 
 
@@ -18,8 +18,8 @@
   width: 240px;
   min-height: 100vh;
 
-  background: #f2f5f1;
-  border-right: 1px solid #dfe6df;
+  background: #fafaf8;
+  border-right: 1px solid #d9d9d4;
 
   display: flex;
   flex-direction: column;
@@ -41,7 +41,7 @@
 
   padding: 10px 14px 32px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .nav {
@@ -54,7 +54,7 @@
 .settings {
   text-decoration: none;
 
-  color: #737e75;
+  color: #66666d;
 
   padding: 11px 14px;
 
@@ -71,13 +71,13 @@
 
 .nav-item:hover,
 .settings:hover {
-  background: #dfe6df;
-  color: #202b24;
+  background: #e8e9e5;
+  color: #18181b;
 }
 
 .nav-item.active {
-  background: #dfe6df;
-  color: #202b24;
+  background: #e2e5df;
+  color: #18181b;
   font-weight: 600;
 }
 
@@ -98,7 +98,7 @@
 
   padding: 36px 40px;
 
-  background: #e9efe9;
+  background: #eeeeeb;
 
   box-sizing: border-box;
 }
@@ -133,7 +133,7 @@
 h1,
 h2,
 h3 {
-  color: #202b24;
+  color: #18181b;
 }
 
 h1 {
@@ -146,7 +146,7 @@ h2 {
 }
 
 p {
-  color: #737e75;
+  color: #66666d;
   line-height: 1.6;
 }
 
@@ -167,14 +167,14 @@ p {
 
   letter-spacing: -0.7px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .dashboard-header p {
   margin: 0;
 
   font-size: 14px;
-  color: #737e75;
+  color: #66666d;
 }
 
 
@@ -195,7 +195,7 @@ p {
 .dashboard-card {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
   border-radius: 8px;
 
   padding: 20px;
@@ -212,7 +212,7 @@ p {
 .dashboard-card:hover {
   transform: translateY(-2px);
 
-  border-color: #dfe6df;
+  border-color: #c8c8c2;
 
   box-shadow:
     0 8px 24px rgba(0, 0, 0, 0.06);
@@ -221,7 +221,7 @@ p {
 .dashboard-card span {
   display: block;
 
-  color: #737e75;
+  color: #66666d;
 
   font-size: 12px;
   font-weight: 600;
@@ -239,7 +239,7 @@ p {
 
   letter-spacing: -0.5px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .dashboard-card p {
@@ -247,7 +247,7 @@ p {
 
   font-size: 12px;
 
-  color: #737e75;
+  color: #85858c;
 }
 
 
@@ -258,7 +258,7 @@ p {
 .dashboard-section {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
   border-radius: 8px;
 
   padding: 22px;
@@ -274,7 +274,7 @@ p {
 
   font-size: 17px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .dashboard-section > p {
@@ -297,9 +297,9 @@ p {
 
   padding: 20px;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dfe3e8;
 
-  background: #f2f5f1;
+  background: #f8faf9;
 
   border-radius: 8px;
 }
@@ -317,7 +317,7 @@ p {
 
   border-radius: 8px;
 
-  background: #24513c;
+  background: #26352f;
 
   color: #ffffff;
 
@@ -332,7 +332,7 @@ p {
 
   margin-bottom: 4px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .insight-card p {
@@ -340,7 +340,7 @@ p {
 
   font-size: 13px;
 
-  color: #737e75;
+  color: #66666d;
 }
 
 
@@ -368,9 +368,9 @@ p {
 
   padding: 15px 16px;
 
-  background: #f2f5f1;
+  background: #f8f9f7;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dfe3df;
 
   border-radius: 7px;
 
@@ -381,9 +381,9 @@ p {
 }
 
 .focus-item:hover {
-  background: #f2f5f1;
+  background: #f1f3ef;
 
-  border-color: #dfe6df;
+  border-color: #cfd5ce;
 
   transform: translateY(-1px);
 }
@@ -401,7 +401,7 @@ p {
 .focus-item strong {
   font-size: 14px;
 
-  color: #202b24;
+  color: #18181b;
 
   overflow: hidden;
 
@@ -413,7 +413,7 @@ p {
 .focus-item span {
   font-size: 12px;
 
-  color: #737e75;
+  color: #85858c;
 }
 
 .focus-item b {
@@ -427,9 +427,9 @@ p {
 
   letter-spacing: 0.5px;
 
-  background: #e9efe9;
+  background: #e9ece7;
 
-  color: #43815c;
+  color: #596455;
 }
 
 
@@ -438,8 +438,8 @@ p {
 ========================================================= */
 
 .focus-item b {
-  background: #e9efe9;
-  color: #43815c;
+  background: #e9ece7;
+  color: #596455;
 }
 
 .focus-item b:first-letter {
@@ -460,9 +460,9 @@ p {
 }
 
 .getting-started div {
-  background: #f2f5f1;
+  background: #f3f4f1;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dedfd9;
 
   border-radius: 7px;
 
@@ -481,9 +481,9 @@ p {
 }
 
 .getting-started div:hover {
-  background: #dce8dc;
+  background: #ebede8;
 
-  border-color: #dfe6df;
+  border-color: #d0d1ca;
 
   transform: translateY(-1px);
 }
@@ -491,7 +491,7 @@ p {
 .getting-started strong {
   font-size: 12px;
 
-  color: #737e75;
+  color: #66666d;
 
   text-transform: uppercase;
 
@@ -503,7 +503,7 @@ p {
 
   font-weight: 700;
 
-  color: #202b24;
+  color: #27272a;
 }
 
 
@@ -545,13 +545,13 @@ p {
 .active-project-info strong {
   font-size: 14px;
 
-  color: #202b24;
+  color: #18181b;
 }
 
 .active-project-info span {
   font-size: 12px;
 
-  color: #737e75;
+  color: #858c9d;
 }
 
 .active-project-info b {
@@ -559,7 +559,7 @@ p {
 
   font-size: 13px;
 
-  color: #202b24;
+  color: #52525b;
 }
 
 
@@ -581,7 +581,7 @@ p {
 
   margin-bottom: 8px;
 
-  color: #202b24;
+  color: #52525b;
 }
 
 .progress-bar {
@@ -589,7 +589,7 @@ p {
 
   height: 7px;
 
-  background: #dfe6df;
+  background: #dedfd9;
 
   border-radius: 10px;
 
@@ -599,7 +599,7 @@ p {
 .progress-fill {
   height: 100%;
 
-  background: #43815c;
+  background: #657461;
 
   border-radius: 10px;
 
@@ -629,7 +629,7 @@ button {
 
   padding: 10px 16px;
 
-  background: #202b24;
+  background: #18181b;
 
   color: #ffffff;
 
@@ -642,7 +642,7 @@ button {
 }
 
 button:hover {
-  background: #202b24;
+  background: #29292d;
 
   transform: translateY(-1px);
 
@@ -673,7 +673,7 @@ button:active {
 .settings-section {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -702,9 +702,9 @@ textarea,
 select {
   background: #ffffff;
 
-  color: #202b24;
+  color: #18181b;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #cfcfca;
 
   border-radius: 7px;
 
@@ -721,13 +721,13 @@ select {
 
 input::placeholder,
 textarea::placeholder {
-  color: #737e75;
+  color: #a1a1a8;
 }
 
 input:focus,
 textarea:focus,
 select:focus {
-  border-color: #43815c;
+  border-color: #657461;
 
   box-shadow:
     0 0 0 3px rgba(101, 116, 97, 0.12);
@@ -755,7 +755,7 @@ textarea {
 .project-card {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -773,7 +773,7 @@ textarea {
 .project-card:hover {
   transform: translateY(-2px);
 
-  border-color: #dfe6df;
+  border-color: #c8c8c2;
 
   box-shadow:
     0 8px 24px rgba(0, 0, 0, 0.06);
@@ -800,21 +800,21 @@ textarea {
 
   border-radius: 20px;
 
-  background: #e9efe9;
+  background: #e9ece7;
 
-  color: #43815c;
+  color: #596455;
 }
 
 .project-status.completed {
-  background: #dce8dc;
+  background: #dfe9e3;
 
-  color: #43815c;
+  color: #416b53;
 }
 
 .tech-stack {
   font-size: 13px;
 
-  color: #737e75;
+  color: #66666d;
 }
 
 
@@ -838,7 +838,7 @@ textarea {
 
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dfe3e8;
 
   border-radius: 8px;
 }
@@ -856,7 +856,7 @@ textarea {
 
   border-radius: 8px;
 
-  background: #24513c;
+  background: #26352f;
 
   color: #ffffff;
 
@@ -874,7 +874,7 @@ textarea {
 }
 
 .project-empty button {
-  background: #24513c;
+  background: #26352f;
 
   color: #ffffff;
 }
@@ -894,7 +894,7 @@ textarea {
 .project-progress-input label {
   font-size: 13px;
 
-  color: #737e75;
+  color: #6f7782;
 }
 
 .project-progress-input strong {
@@ -934,7 +934,7 @@ textarea {
 
   background: #ffffff !important;
 
-  border: 1px solid #dfe6df !important;
+  border: 1px solid #dfe3e8 !important;
 
   border-radius: 8px !important;
 }
@@ -951,9 +951,9 @@ textarea {
 
   background: #ffffff !important;
 
-  color: #202b24 !important;
+  color: #1f2933 !important;
 
-  border: 1px solid #dfe6df !important;
+  border: 1px solid #cfd5dc !important;
 
   border-radius: 6px !important;
 
@@ -967,7 +967,7 @@ textarea {
 
   white-space: nowrap !important;
 
-  background: #24513c !important;
+  background: #26352f !important;
 
   color: #ffffff !important;
 
@@ -1009,7 +1009,7 @@ textarea {
 
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1019,7 +1019,7 @@ textarea {
 }
 
 .task-item:hover {
-  border-color: #dfe6df;
+  border-color: #c8c8c2;
 
   box-shadow:
     0 5px 16px rgba(0, 0, 0, 0.04);
@@ -1029,7 +1029,7 @@ textarea {
   width: 18px;
   height: 18px;
 
-  accent-color: #43815c;
+  accent-color: #657461;
 }
 
 .task-info {
@@ -1045,7 +1045,7 @@ textarea {
 }
 
 .task-info span {
-  color: #737e75;
+  color: #85858c;
 
   font-size: 12px;
 }
@@ -1063,13 +1063,13 @@ textarea {
 
   font-size: 12px;
 
-  background: #e9efe9;
+  background: #e9ece7;
 
-  color: #43815c;
+  color: #596455;
 }
 
 .priority.high {
-  background: #dfe6df;
+  background: #f1dfdf;
 
   color: #8d3f3f;
 }
@@ -1081,9 +1081,9 @@ textarea {
 }
 
 .priority.low {
-  background: #dce8dc;
+  background: #dfe9e3;
 
-  color: #43815c;
+  color: #416b53;
 }
 
 
@@ -1102,7 +1102,7 @@ textarea {
 .goal-card {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1130,13 +1130,13 @@ textarea {
 .goal-header span {
   font-weight: 700;
 
-  color: #43815c;
+  color: #657461;
 }
 
 .goal-footer {
   margin-top: 15px;
 
-  color: #737e75;
+  color: #85858d;
 
   font-size: 13px;
 }
@@ -1165,7 +1165,7 @@ textarea {
 .github-profile {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1194,7 +1194,7 @@ textarea {
 .github-stat {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1231,7 +1231,7 @@ textarea {
 .analytics-card {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1239,7 +1239,7 @@ textarea {
 }
 
 .analytics-card span {
-  color: #737e75;
+  color: #66666d;
 
   font-size: 13px;
 }
@@ -1259,7 +1259,7 @@ textarea {
 .analytics-section {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1296,7 +1296,7 @@ textarea {
 .note-card {
   background: #ffffff;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #d9d9d4;
 
   border-radius: 8px;
 
@@ -1321,7 +1321,7 @@ textarea {
 .delete-note {
   background: transparent;
 
-  color: #737e75;
+  color: #71717a;
 
   padding: 5px;
 
@@ -1329,9 +1329,9 @@ textarea {
 }
 
 .delete-note:hover {
-  background: #e9efe9;
+  background: #eeeeeb;
 
-  color: #202b24;
+  color: #18181b;
 
   box-shadow: none;
 }
@@ -1354,7 +1354,7 @@ textarea {
 .profile-form label {
   font-size: 13px;
 
-  color: #737e75;
+  color: #66666d;
 }
 
 .setting-row {
@@ -1365,7 +1365,7 @@ textarea {
 
   padding: 18px 0;
 
-  border-bottom: 1px solid #dfe6df;
+  border-bottom: 1px solid #e1e1dc;
 }
 
 .setting-row:last-child {
@@ -1385,21 +1385,21 @@ textarea {
 .toggle {
   min-width: 55px;
 
-  background: #dfe6df;
+  background: #dedfd9;
 
-  color: #737e75;
+  color: #66666d;
 
   box-shadow: none;
 }
 
 .toggle:hover {
-  background: #dfe6df;
+  background: #d2d3cd;
 
   box-shadow: none;
 }
 
 .toggle.active {
-  background: #43815c;
+  background: #657461;
 
   color: #ffffff;
 }
@@ -1419,7 +1419,7 @@ textarea {
 
   padding: 22px;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dfe3e8;
 
   background: #ffffff;
 
@@ -1447,7 +1447,7 @@ textarea {
 
   border-radius: 8px;
 
-  background: #24513c;
+  background: #26352f;
 
   color: #ffffff;
 
@@ -1458,7 +1458,7 @@ textarea {
 .next-action-label {
   display: block;
 
-  color: #737e75;
+  color: #7a818b;
 
   font-size: 11px;
 
@@ -1494,9 +1494,9 @@ textarea {
 
   padding: 22px;
 
-  border: 1px solid #dfe6df;
+  border: 1px solid #dfe3e8;
 
-  background: #f2f5f1;
+  background: #f8faf9;
 
   border-radius: 8px;
 }
@@ -1666,26 +1666,26 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #e9efe9;
-  color: #202b24;
+  background: #eeeeeb;
+  color: #18181b;
   font-size: 14px;
   font-weight: 600;
 }
 /* ===== Auth pages ===== */
 .auth-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
-.auth-card { width: 100%; max-width: 400px; padding: 32px; background: #ffffff; border: 1px solid #dfe6df; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+.auth-card { width: 100%; max-width: 400px; padding: 32px; background: #fff; border: 1px solid #e4e4e0; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
 .auth-header { margin-bottom: 24px; text-align: center; }
 .auth-header h1 { margin: 8px 0; font-size: 24px; }
-.auth-header p { margin: 0; color: #737e75; font-size: 14px; }
-.auth-logo { font-weight: 700; letter-spacing: 2px; color: #24513c; }
+.auth-header p { margin: 0; color: #6b6b70; font-size: 14px; }
+.auth-logo { font-weight: 700; letter-spacing: 2px; color: #26352f; }
 .auth-form { display: flex; flex-direction: column; gap: 16px; }
 .auth-form .form-group { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
-.auth-form input { width: 100%; padding: 11px 12px; border: 1px solid #dfe6df; border-radius: 8px; font: inherit; background: #ffffff; color: #202b24; }
-.auth-form input:focus { outline: 2px solid #24513c; outline-offset: 1px; }
-.auth-button { padding: 12px; border: 0; border-radius: 8px; background: #24513c; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer; }
+.auth-form input { width: 100%; padding: 11px 12px; border: 1px solid #d6d6d1; border-radius: 8px; font: inherit; background: #fff; color: #18181b; }
+.auth-form input:focus { outline: 2px solid #26352f; outline-offset: 1px; }
+.auth-button { padding: 12px; border: 0; border-radius: 8px; background: #26352f; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .auth-button:disabled { opacity: 0.6; cursor: default; }
 .auth-error, .auth-success { padding: 10px 12px; border-radius: 8px; font-size: 13px; }
-.auth-error { background: #f2f5f1; color: #a32020; }
-.auth-success { background: #e9efe9; color: #1f6b35; }
+.auth-error { background: #fdecec; color: #a32020; }
+.auth-success { background: #e9f5ec; color: #1f6b35; }
 .forgot-password, .auth-footer { margin-top: 16px; text-align: center; font-size: 13px; }
-.auth-page a { color: #24513c; font-weight: 600; }
+.auth-page a { color: #26352f; font-weight: 600; }
