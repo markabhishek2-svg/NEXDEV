@@ -31,15 +31,15 @@
 }
 
 .analytics-card {
-  border: 1px solid #e7deda;
-  background: #f7f4f0;
+  border: 1px solid #d9ddd8;
+  background: #fafaf8;
   padding: 22px;
 }
 
 .analytics-card span {
   display: block;
   font-size: 13px;
-  color: #77716f;
+  color: #6c756d;
   margin-bottom: 10px;
 }
 
@@ -47,14 +47,14 @@
   margin: 0;
   font-size: 30px;
   font-weight: 600;
-  color: #762f43;
+  color: #26352f;
 }
 
 .analytics-card p {
   margin: 8px 0 0;
   font-size: 13px;
   line-height: 1.5;
-  color: #77716f;
+  color: #737a74;
 }
 
 /* =========================================
@@ -62,21 +62,21 @@
    ========================================= */
 
 .analytics-section {
-  border: 1px solid #e7deda;
-  background: #f7f4f0;
+  border: 1px solid #d9ddd8;
+  background: #fafaf8;
   padding: 24px;
   margin-bottom: 20px;
 }
 
 .analytics-section > h2 {
   margin: 0;
-  color: #762f43;
+  color: #26352f;
   font-size: 20px;
   font-weight: 600;
 }
 
 .analytics-section > p {
-  color: #77716f;
+  color: #737a74;
   font-size: 14px;
   line-height: 1.6;
   margin-top: 7px;
@@ -92,7 +92,7 @@
 
 .analytics-subsection h3 {
   margin: 0 0 16px;
-  color: #762f43;
+  color: #26352f;
   font-size: 16px;
   font-weight: 600;
 }
@@ -106,14 +106,14 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 1px;
   margin-top: 20px;
-  border: 1px solid #e7deda;
-  background: #e7deda;
+  border: 1px solid #d9ddd8;
+  background: #d9ddd8;
 }
 
 .getting-started > div {
   min-height: 82px;
   padding: 18px;
-  background: #f7f4f0;
+  background: #fafaf8;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -123,13 +123,13 @@
 .getting-started strong {
   font-size: 12px;
   font-weight: 500;
-  color: #77716f;
+  color: #737a74;
 }
 
 .getting-started span {
   font-size: 21px;
   font-weight: 600;
-  color: #762f43;
+  color: #26352f;
 }
 
 /* =========================================
@@ -143,15 +143,15 @@
 }
 
 .comparison-card {
-  border: 1px solid #e7deda;
+  border: 1px solid #d9ddd8;
   padding: 20px;
-  background: #fffefc;
+  background: #ffffff;
 }
 
 .comparison-card span {
   display: block;
   font-size: 13px;
-  color: #77716f;
+  color: #737a74;
   margin-bottom: 8px;
 }
 
@@ -159,36 +159,36 @@
   display: block;
   font-size: 28px;
   font-weight: 600;
-  color: #762f43;
+  color: #26352f;
 }
 
 .comparison-card p {
   margin: 6px 0 0;
   font-size: 13px;
-  color: #77716f;
+  color: #737a74;
 }
 
 .weekly-change {
   margin-top: 16px;
   padding: 16px 20px;
-  border: 1px solid #e7deda;
-  background: #fffefc;
+  border: 1px solid #d9ddd8;
+  background: #ffffff;
 }
 
 .weekly-change strong {
-  color: #762f43;
+  color: #26352f;
 }
 
 .weekly-change span {
   margin-left: 12px;
   font-weight: 600;
-  color: #a65366;
+  color: #657461;
 }
 
 .weekly-change p {
   margin: 6px 0 0;
   font-size: 13px;
-  color: #77716f;
+  color: #737a74;
 }
 
 /* =========================================
@@ -209,19 +209,19 @@
   align-items: center;
   margin-bottom: 7px;
   font-size: 13px;
-  color: #77716f;
+  color: #5f6861;
 }
 
 .progress-bar {
   width: 100%;
   height: 6px;
-  background: #e7deda;
+  background: #e2e5e1;
   overflow: hidden;
 }
 
 .progress-fill {
   height: 100%;
-  background: #a65366;
+  background: #657461;
   transition: width 0.3s ease;
 }
 
@@ -238,19 +238,19 @@
 
 .section-heading-row p {
   margin: 7px 0 0;
-  color: #77716f;
+  color: #737a74;
   font-size: 14px;
   line-height: 1.6;
 }
 
 .section-label {
   flex-shrink: 0;
-  border: 1px solid #e7deda;
+  border: 1px solid #d9ddd8;
   padding: 6px 9px;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: #77716f;
+  color: #737a74;
 }
 
 .project-health-grid {
@@ -261,8 +261,8 @@
 }
 
 .project-health-card {
-  border: 1px solid #e7deda;
-  background: #fffefc;
+  border: 1px solid #d9ddd8;
+  background: #ffffff;
   padding: 22px;
 }
 
@@ -272,12 +272,12 @@
   align-items: flex-start;
   gap: 16px;
   padding-bottom: 18px;
-  border-bottom: 1px solid #e7deda;
+  border-bottom: 1px solid #e2e5e1;
 }
 
 .health-card-header h3 {
   margin: 0;
-  color: #762f43;
+  color: #26352f;
   font-size: 17px;
   font-weight: 600;
 }
@@ -286,13 +286,13 @@
   display: block;
   margin-top: 5px;
   font-size: 12px;
-  color: #77716f;
+  color: #737a74;
 }
 
 .health-badge {
   flex-shrink: 0;
   padding: 5px 9px;
-  border: 1px solid #e7deda;
+  border: 1px solid #d9ddd8;
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
@@ -304,33 +304,33 @@
    ========================================= */
 
 .health-active .health-badge {
-  color: #a65366;
-  border-color: #e7deda;
-  background: #f7f4f0;
+  color: #536453;
+  border-color: #bfc9bf;
+  background: #f3f6f2;
 }
 
 .health-at_risk .health-badge {
   color: #8a6d35;
   border-color: #d9cda9;
-  background: #f7f4f0;
+  background: #faf7ed;
 }
 
 .health-stalled .health-badge {
   color: #9a4d4d;
   border-color: #dfc1c1;
-  background: #f7f4f0;
+  background: #fbf3f3;
 }
 
 .health-completed .health-badge {
-  color: #a65366;
-  border-color: #e7deda;
-  background: #f7f4f0;
+  color: #4e6657;
+  border-color: #c1cec4;
+  background: #f2f6f3;
 }
 
 .health-new .health-badge {
-  color: #77716f;
-  border-color: #e7deda;
-  background: #f7f4f0;
+  color: #59646c;
+  border-color: #c8ced2;
+  background: #f4f6f7;
 }
 
 /* =========================================
@@ -350,26 +350,26 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 1px;
   margin-top: 20px;
-  background: #e7deda;
-  border: 1px solid #e7deda;
+  background: #d9ddd8;
+  border: 1px solid #d9ddd8;
 }
 
 .health-metrics > div {
   padding: 13px;
-  background: #f7f4f0;
+  background: #fafaf8;
 }
 
 .health-metrics span {
   display: block;
   font-size: 11px;
-  color: #77716f;
+  color: #737a74;
   margin-bottom: 5px;
 }
 
 .health-metrics strong {
   display: block;
   font-size: 14px;
-  color: #762f43;
+  color: #26352f;
   font-weight: 600;
 }
 
@@ -387,7 +387,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #77716f;
+  color: #737a74;
 }
 
 .health-signal {
@@ -395,7 +395,7 @@
   align-items: flex-start;
   gap: 9px;
   padding: 9px 0;
-  border-top: 1px solid #e7deda;
+  border-top: 1px solid #e6e8e5;
 }
 
 .health-signal span {
@@ -405,7 +405,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #e7deda;
+  border: 1px solid #d9ddd8;
   font-size: 11px;
   font-weight: 600;
 }
@@ -414,29 +414,29 @@
   margin: 1px 0 0;
   font-size: 12px;
   line-height: 1.5;
-  color: #77716f;
+  color: #5f6861;
 }
 
 .health-signal.positive span {
-  color: #a65366;
-  background: #f7f4f0;
+  color: #536453;
+  background: #f3f6f2;
 }
 
 .health-signal.warning span {
   color: #8a6d35;
-  background: #f7f4f0;
+  background: #faf7ed;
 }
 
 .health-empty {
   margin-top: 20px;
-  border: 1px dashed #e7deda;
+  border: 1px dashed #cfd4cf;
   padding: 28px;
   text-align: center;
 }
 
 .health-empty p {
   margin: 0;
-  color: #77716f;
+  color: #737a74;
   font-size: 13px;
 }
 
@@ -449,9 +449,9 @@
   align-items: flex-start;
   gap: 14px;
   margin-top: 18px;
-  border: 1px solid #e7deda;
+  border: 1px solid #d9ddd8;
   padding: 20px;
-  background: #fffefc;
+  background: #ffffff;
 }
 
 .insight-icon {
@@ -461,19 +461,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #e7deda;
-  color: #a65366;
+  border: 1px solid #cfd5cf;
+  color: #657461;
 }
 
 .insight-card strong {
   display: block;
-  color: #762f43;
+  color: #26352f;
   font-size: 14px;
 }
 
 .insight-card p {
   margin: 6px 0 0;
-  color: #77716f;
+  color: #626b64;
   font-size: 13px;
   line-height: 1.6;
 }

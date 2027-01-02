@@ -440,7 +440,7 @@ function Github() {
           <p
             style={{
               marginTop: "8px",
-              color: "#77716f",
+              color: "#666",
             }}
           >
             Make sure the NEXDEV backend is

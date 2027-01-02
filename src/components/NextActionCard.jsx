@@ -16,14 +16,14 @@ const LABELS = {
 };
 
 const s = {
-  card: { border: "1px solid #e7deda", borderRadius: 12, padding: 22, background: "#fffefc", marginBottom: 24 },
+  card: { border: "1px solid #dfe3e8", borderRadius: 12, padding: 22, background: "#fff", marginBottom: 24 },
   top: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 },
   label: { fontSize: 12, fontWeight: 600, letterSpacing: 0.6, textTransform: "uppercase", opacity: 0.65 },
   title: { margin: "6px 0 8px", fontSize: 20 },
   text: { margin: "0 0 14px", fontSize: 14, lineHeight: 1.5 },
   chips: { display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 14 },
-  chip: { fontSize: 12, padding: "4px 10px", borderRadius: 999, background: "#f7f4f0" },
-  btn: { fontSize: 12, padding: "6px 12px", borderRadius: 8, border: "1px solid #e7deda", background: "#fffefc", cursor: "pointer" },
+  chip: { fontSize: 12, padding: "4px 10px", borderRadius: 999, background: "#f1f3f5" },
+  btn: { fontSize: 12, padding: "6px 12px", borderRadius: 8, border: "1px solid #dfe3e8", background: "#fff", cursor: "pointer" },
   small: { fontSize: 13, opacity: 0.75, margin: "10px 0 0" },
   row: { display: "flex", justifyContent: "space-between", fontSize: 13, padding: "4px 0" },
 };
