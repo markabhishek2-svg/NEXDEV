@@ -12,8 +12,8 @@
     "Segoe UI",
     sans-serif;
 
-  color: #18181b;
-  background: #f5f5f3;
+  color: #292526;
+  background: #f7f4f0;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -39,8 +39,8 @@ body {
   min-width: 320px;
   min-height: 100vh;
 
-  background: #f5f5f3;
-  color: #18181b;
+  background: #f7f4f0;
+  color: #292526;
 }
 
 button,

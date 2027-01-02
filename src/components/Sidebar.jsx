@@ -6,7 +6,7 @@ import { useAuth } from "../auth/AuthContext";
 
 const signOutStyle = {
   background: "transparent",
-  color: "#66666d",
+  color: "#77716f",
   textAlign: "left",
   padding: "11px 14px",
   borderRadius: 7,

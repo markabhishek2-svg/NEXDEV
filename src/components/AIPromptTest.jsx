@@ -36,7 +36,7 @@ function AIPromptTest() {
       style={{
         padding: "32px",
         minHeight: "100%",
-        background: "#eeeeeb",
+        background: "#f0ebe7",
         fontFamily:
           "Inter, ui-sans-serif, system-ui, sans-serif",
       }}
@@ -50,7 +50,7 @@ function AIPromptTest() {
         <h1
           style={{
             marginBottom: "8px",
-            color: "#26352f",
+            color: "#762f43",
           }}
         >
           NEXDEV AI Prompt Test
@@ -59,7 +59,7 @@ function AIPromptTest() {
         <p
           style={{
             marginBottom: "24px",
-            color: "#657461",
+            color: "#a65366",
           }}
         >
           Generates the grounded AI request from the
@@ -72,11 +72,11 @@ function AIPromptTest() {
           disabled={loading}
           style={{
             padding: "12px 18px",
-            border: "1px solid #26352f",
+            border: "1px solid #762f43",
             background: loading
-              ? "#d9d9d4"
-              : "#26352f",
-            color: loading ? "#657461" : "#ffffff",
+              ? "#e7deda"
+              : "#762f43",
+            color: loading ? "#a65366" : "#fffefc",
             cursor: loading
               ? "not-allowed"
               : "pointer",
@@ -94,15 +94,15 @@ function AIPromptTest() {
             style={{
               marginTop: "24px",
               padding: "24px",
-              background: "#fafaf8",
-              border: "1px solid #d4d4cf",
+              background: "#f7f4f0",
+              border: "1px solid #e7deda",
               overflow: "auto",
               maxHeight: "700px",
               whiteSpace: "pre-wrap",
               wordBreak: "break-word",
               fontSize: "13px",
               lineHeight: 1.6,
-              color: "#26352f",
+              color: "#762f43",
             }}
           >
             {JSON.stringify(result, null, 2)}

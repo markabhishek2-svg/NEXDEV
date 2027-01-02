@@ -42,8 +42,8 @@ function AIReasoningTest() {
           style={{
             marginTop: "20px",
             padding: "20px",
-            background: "#f5f5f2",
-            border: "1px solid #ddd",
+            background: "#f7f4f0",
+            border: "1px solid #e7deda",
             overflow: "auto",
             maxHeight: "700px",
             whiteSpace: "pre-wrap",
