@@ -3,7 +3,8 @@
 A developer workspace that tells you what to work on next, and why.
 
 **Live app:** https://nexdev-omega.vercel.app (create an account, then click **Try with demo data**)
-![NEXDEV dashboard]<img width="1901" height="920" alt="dashboard" src="https://github.com/user-attachments/assets/8bb7b762-dac7-4174-a5be-6ae811633c54" />
+
+<img width="1901" height="920" alt="dashboard" src="https://github.com/user-attachments/assets/8bb7b762-dac7-4174-a5be-6ae811633c54" />
 
 
 ## What it does
